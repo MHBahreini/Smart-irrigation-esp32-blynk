@@ -9,6 +9,7 @@
 | Manual Bypass Valves | 4 | 1/2" manual ball/gate valves | Installed in parallel with each zone valve for emergency override |
 | Power Supply | 1 | 220V AC to 5V DC, 1.5A module | Main DC rail for MCU, sensors, and relay logic |
 | Master Valve Node *(Planned)* | 1 | ESP8266 + relay/driver (via ESP-NOW) | Deferred to future release; firmware currently reserves `GPIO15` (Active HIGH) |
+| Series Current-Limiting Resistors *(Planned)* | 4 | `< 100Ω` resistor (e.g., `47Ω–68Ω`, 1 per ADC channel) | Placed in series before the Schottky clamp diodes to limit inrush/transient current |
 
 ## Installation & Safety Notes
 
