@@ -21,6 +21,9 @@ automatic and manual (`0–4095`) soil ADC calibration, smart main-valve handlin
 | Soil Sensors 1–4 | `GPIO34`, `GPIO35`, `GPIO32`, `GPIO33` | Analog soil moisture inputs |
 | Zone Relays 1–4 | `GPIO25`, `GPIO26`, `GPIO27`, `GPIO14` | Active LOW (`LOW` = ON) |
 | Main Valve | `GPIO15` | Active HIGH (`HIGH` = OPEN) |
+## Roadmap (Future Releases)
+
+- **Wireless Master Valve (`ESP8266` + `ESP-NOW`):** Move the main valve control off the local `GPIO15` pin to a remote **ESP8266** node communicating with the main **ESP32-WROOM-32** controller via **ESP-NOW** (deferred for winter since irrigation is currently offline).
 
 ## Security Note Before Publishing
 
