@@ -1,4 +1,3 @@
-# Arduino IDE build artifacts
 *.hex
 *.elf
 *.bin
@@ -11,8 +10,10 @@ build/
 .pio/
 .vscode/
 
-# Local secrets (keep secrets.h.example and encrypted secrets.h.enc only)
-firmware/smart_irrigation_esp32/secrets.h
+# Local secrets (keep secrets.h.example only)
+secrets.h
+**/secrets.h
+*.secret
 
 # OS & Editor temporary files
 Thumbs.db
