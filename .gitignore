@@ -1,0 +1,25 @@
+# Arduino IDE build artifacts
+*.hex
+*.elf
+*.bin
+*.map
+*.eep
+build/
+.build/
+
+# PlatformIO / VS Code
+.pio/
+.vscode/
+
+# Local secrets (keep secrets.h.example and encrypted secrets.h.enc only)
+firmware/smart_irrigation_esp32/secrets.h
+
+# OS & Editor temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.bak
+*.swp
+*~
+*.log
