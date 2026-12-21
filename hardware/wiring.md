@@ -10,6 +10,10 @@
 - **Main Valve Logic:** Opens a closed master valve on watering start and closes it after completion; leaves it open if already open beforehand.
 - **Persistence & Recovery:** Periodically saves watering state, active zone, valve states, alarms, and elapsed time to NVS (`Preferences`), plus Wi-Fi/Blynk auto-reconnect and `WIFI_PS_NONE`.
 - **Thermal Protection:** Logs warnings at `70°C`, disables Wi-Fi/Blynk at `80°C`, enters `300 s` deep sleep at `90°C`, and recovers around `65°C`.
+## Planned Hardware Revisions
+
+- **ADC Input Protection (`GPIO34`, `GPIO35`, `GPIO32`, `GPIO33`):** Place one series resistor (`< 100Ω`, e.g., `47Ω–68Ω`) on each sensor line ahead of dual Schottky clamping diodes (to `3.3V` and `GND`) to limit inrush current and clamp environmental transients. Re-run dry/wet calibration after assembly.
+- **Wireless Master Valve (`ESP8266` + `ESP-NOW`):** Relocate master valve control from local `GPIO15` to a remote **ESP8266** node communicating over **ESP-NOW**.
 
 ## Pinout Summary
 
